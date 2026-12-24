@@ -1,4 +1,4 @@
-const CACHE_NAME = 'financiero-familiar-v3'
+const CACHE_NAME = 'financiero-familiar-v4'
 const DB_NAME = 'financiero-familiar-sw'
 const DB_VERSION = 1
 const STORE = 'kv'
